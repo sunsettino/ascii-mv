@@ -1,0 +1,3 @@
+make sure to install https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-05-25-14-02/ffmpeg-N-124633-gc79dfd29e6-win64-gpl.zip
+
+if you have a different OS make sure to consult the source code at https://github.com/BtbN/FFmpeg-Builds/releases or just ask AI
